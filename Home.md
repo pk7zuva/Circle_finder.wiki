@@ -33,7 +33,7 @@ Welcome to the Circle_finder wiki!
 
 **### This is step by step guide to run Circle_Finder**
 
-**Step 1:** Clone the repository
+**### Step 1:** Clone the repository
 
 git clone https://github.com/pk7zuva/Circle_finder.git
 
