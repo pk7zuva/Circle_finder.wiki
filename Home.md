@@ -1,6 +1,6 @@
 ### Important Note about the update:
 
-**If your sequencing read length is >= 100 bases long then it is recommended to use only the following script **
+**### If your sequencing read length is >= 100 bases long then it is recommended to use only the following script **
 **"### circle_finder-pipeline-bwa-mem-samblaster.sh"**
 
 #Use this script if your read length is >= 100 base
