@@ -35,7 +35,7 @@ Also one need to download the whole genome and index file link provided in to "d
 
 Welcome to the Circle_finder wiki!
 
-**### # This is step by step guide to run Circle_Finder. Use the below steps if your read length <100 bases**
+### This is step by step guide to run Circle_Finder. Use the below steps if your read length <100 bases
 
 ### Step 1: Clone the repository
 
