@@ -1,9 +1,13 @@
 ### Important Note about the update:
 
-**If your sequencing read length is >= 100 bases long then it is recommended to use the following script **
+**If your sequencing (paired-end) read length is >= 100 bases long and your sample was also enriched for circular DNA then it is recommended to use the following script **
 **"circle_finder-pipeline-bwa-mem-samblaster.sh"**
 
-Also one need to download the whole genome and index file link provided in to "download-link-hg38-and-bowtie-index.txt" file.
+
+**Note: If your sample was not enriched for circular DNA (like normal ATAC-seq, whole-genome sequencing, etc.) and read length >75 bases long then use the following script **
+**"circle_finder-pipeline-bwa-mem-samblaster.sh"**
+
+**Note: Circle_finder can not be used if your sample was not enriched for circular DNA before library preparation AND length of read <75.
 
 
 
@@ -35,7 +39,7 @@ Also one need to download the whole genome and index file link provided in to "d
 
 Welcome to the Circle_finder wiki!
 
-### This is step by step guide to run Circle_Finder. Use the below steps if your read length <100 bases
+### This is a step by step guide to run Circle_Finder (if your sample was enriched for circular DNA and the read length of your paired-end sequencing library is <75 bases). 
 
 ### Step 1: Clone the repository
 
